@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Footer</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  color: #ccc;
+  padding: 40px 50px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin: 8px 0;
+}
+
+.footer ul li a {
+  text-decoration: none;
+  color: #ccc;
+}
+
+.footer ul li a:hover {
+  color: #ff6ec4;
+}
+
+/* Social icons */
+.socials {
+  display: flex;
+  gap: 10px;
+}
+
+.socials div {
+  width: 35px;
+  height: 35px;
+  background: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.socials div:hover {
+  background: #ff6ec4;
+  color: white;
+}
+
+/* Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<footer class="footer" style="position: fixed; bottom: 0;width: 100%;">
+  <div class="footer-container">
+
+    <div class="footer-col">
+      <h3>MyBrand</h3>
+      <p>Building modern and beautiful web experiences.</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/about">About</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <ul>
+        <li>Email: info@mybrand.com</li>
+        <li>Phone: +91 9876543210</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Follow Us</h3>
+      <div class="socials">
+        <div>F</div>
+        <div>I</div>
+        <div>T</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Django App | All Rights Reserved
+  </div>
+</footer>
+
+</body>
+</html>
